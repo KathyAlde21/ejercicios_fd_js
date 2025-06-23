@@ -1,0 +1,28 @@
+h1 {
+    text-align: center;
+    color: #02acca;
+}
+.button {
+    width: 20%;
+    padding: 10px 20px;
+    background-color: #02acca;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#registrado{
+    text-align: center;
+    margin-top: 40px;
+    color: #02acca;
+}
+
+#btn{
+    background-color: #02acca;
+    color: white;
+    border-radius: 5px;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}

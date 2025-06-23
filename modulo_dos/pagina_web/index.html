@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pagina Web</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="./index.html">FOODHERO</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ** Web ** -->
+    <main class="container mt-4">
+        <div class="row mb-4">
+            <div class="col-md-12">
+                <h1>FOODHERO</h1>
+                <ul>
+                    <li><a href="#comoFunciona">¿Cómo funciona?</a></li>
+                    <li><a href="#asociados">Restaurantes</a></li>
+                    <li><a href="#reservar">Reservar</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+        <!-- ** Cómo funciona ** -->
+        <div class="row mb-4">
+            <div class="col-md-12">
+                <h2 id="comoFunciona">¿Cómo funciona?</h2>
+                <p>FOODHERO conecta restaurantes con excedentes de comida con personas interesadas en adquirir alimentos a precios reducidos. Los restaurantes publican sus ofertas y los usuarios pueden reservar en línea y recoger en horarios definidos.</p>
+                <ul>
+                    <li>1. Explora las ofertas de los restaurantes.</li>
+                    <li>2. Reserva tu comida favorita en línea.</li>
+                    <li>3. Recógela en el horario indicado.</li>
+                </ul>
+            </div>
+        </div>
+        <!-- ** Restaurantes Asociados ** -->
+        <div class="row mb-4">
+            <div class="col-md-7">
+                <h2 id="asociados">Restaurantes Asociados</h2>
+                <table class="table table-borderless">
+                    <thead>
+                        <tr>
+                            <th scope="col"><b>Nombre</b></th>
+                            <th scope="col"><b>Oferta</b></th>
+                            <th scope="col"><b>Precio</b></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>La Pizzería Feliz</td>
+                            <td>2 porciones de pizza + bebida</td>
+                            <td>$ 3.000</td>
+                        </tr>
+                        <tr>
+                            <td>Comida China Express</td>
+                            <td>Combo arroz + pollo agridulce</td>
+                            <td>$ 4.500</td>
+                        </tr>
+                        <tr>
+                            <td>Panadería Dulce Hogar</td>
+                            <td>3 piezas de pan del día</td>
+                            <td>$ 1.500</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+        <!-- ** Reservar Pedido ** -->
+        <div class="row mb-4">
+            <div class="col-md-12">
+                <h2 id="reservar">Reservar Pedido</h2>
+                <div class="row g-3">
+                    <div class="col-md">
+                        <label for="nombre" class="form-label">Nombre</label>
+                        <input type="text" class="form-control" id="nombre" placeholder="Ingrese su nombre"></input>
+                    </div>
+                    <div class="col-md">
+                        <label for="selecciona" class="form-label">Selecciona un restaurante:</label>
+                        <select class="form-select" aria-label="Default select example">
+                        <option selected>--Selecciona--</option>
+                        <option value="1">La Pizzería Feliz</option>
+                        <option value="2">Comida China Express</option>
+                        <option value="3">Panadería Dulce Hogar</option>
+                        </select>                        
+                    </div>
+                    <div class="col-md">
+                        <label for="time" class="form-label">Hora de recogida</label>
+                        <input type="time" class="form-control" id="time" placeholder="Selecciona la hora"></input> 
+                    </div>
+                </div>
+                <div class="row g-2 mt-2">
+                    <div class="col-md">
+                        <label for="exampleFormControlTextarea1" class="form-label">Comentarios adicionales:</label>
+                        <textarea class="form-control" id="textArea" rows="8" placeholder="Ej. Sin picante, llevar cambio..."></textarea>
+                    </div>
+                    <div class="col-md d-flex align-items-end">
+                        <button type="submit">Resevar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- ** Contacto y RRSS ** -->
+        <div class="row mb-4">
+            <div class="col-md-12">
+                <p id="contacto">Contacto: 
+                    <a href="mailto:foodhero@ejemplo.com">Contacto: foodhero@ejemplo.com</a>
+                    | <a href="tel:+56 9 1234 9874">Teléfono: +56 9 1234 9874</a>  
+                </p>
+            </div>
+            <div>
+                <p id="siguenos">Siguenos: 
+                    <a href="https://www.facebook.com/">Facebook</a>
+                    | <a href="https://www.instagram.com/">Instagram</a>
+                    | <a href="https://x.com/?lang=es">X</a>  
+                </p>
+            </div>
+        </div>
+        <!-- ** Fin Web ** -->       
+    </main>
+
+    <!-- ** Footer ** -->
+    <footer>
+        <div class="container text-center mt-4">
+            <p>&copy; 2025 FOODHERO. Todos los derechos reservados.</p>
+            <p>Desarrollado por Kathy Alderete</p>
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js" integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js" integrity="sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDz/bgldoEyl4H0zUF0QKbrJ0EcQF" crossorigin="anonymous"></script>
+    <script src="./assets/js/script.js"></script>
+
+</body>
+</html>
